@@ -1,0 +1,168 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1220;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #111d30;
+  border-bottom: 1px solid #26354c;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #39d98a;
+}
+
+.logo span {
+  color: white;
+}
+
+.status {
+  color: #39d98a;
+  font-size: 11px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.hero {
+  padding: 35px 10px;
+}
+
+.hero p:first-child {
+  color: #39d98a;
+  letter-spacing: 2px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+h1 span {
+  color: #39d98a;
+}
+
+.muted {
+  color: #93a4bc;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: #121d30;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+label {
+  color: #93a4bc;
+  font-size: 12px;
+}
+
+select, input {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #26354c;
+  background: #0b1526;
+  color: white;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+button {
+  background: #39d98a;
+  color: #07170f;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.empty, .analysis {
+  background: #121d30;
+  border: 1px solid #26354c;
+  padding: 22px;
+  border-radius: 12px;
+  color: #93a4bc;
+  margin-top: 12px;
+}
+
+.match {
+  background: #121d30;
+  border: 1px solid #26354c;
+  border-radius: 12px;
+  padding: 17px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.match:active {
+  border-color: #39d98a;
+}
+
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.score {
+  color: #39d98a;
+  font-size: 20px;
+}
+
+footer {
+  border-top: 1px solid #26354c;
+  margin-top: 50px;
+  padding: 25px 0;
+  color: #718198;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media(max-width:500px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  .status {
+    font-size: 9px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
