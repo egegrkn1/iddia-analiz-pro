@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>İddia Analiz Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">IA <span>PRO</span></div>
+  <div class="status">● CANLI FUTBOL ANALİZİ</div>
+</header>
+
+<main>
+  <section class="hero">
+    <p>PROFESYONEL MAÇ ANALİZİ</p>
+    <h1>İddia Analiz<br><span>Pro.</span></h1>
+    <p class="muted">Veriye dayalı futbol analiz platformu.</p>
+  </section>
+
+  <section class="filters">
+    <label>Lig seç
+      <select id="league">
+        <option value="all">Tüm ligler</option>
+        <option value="eng.1">Premier League</option>
+        <option value="esp.1">La Liga</option>
+        <option value="ger.1">Bundesliga</option>
+        <option value="ita.1">Serie A</option>
+        <option value="tur.1">Süper Lig</option>
+        <option value="uefa.champions">Şampiyonlar Ligi</option>
+      </select>
+    </label>
+    <label>Tarih
+      <input type="date" id="matchDate">
+    </label>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>⚽ Günün Maçları</h2>
+      <button onclick="loadMatches()">Yenile ↻</button>
+    </div>
+    <div id="matches">
+      <div class="empty">Maçlar yükleniyor...</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>📊 Maç Analizi</h2>
+    <div id="analysis" class="analysis">
+      Analiz etmek istediğin maçı seç.
+    </div>
+  </section>
+
+  <footer>
+    İDDİA ANALİZ PRO<br>
+    İstatistiksel analizdir, kesin kazanç garantisi değildir.
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
